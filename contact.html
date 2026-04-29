@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact – CaterTheme</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav>
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="images/logo.png" alt="CaterTheme Logo" />
+        <span>CaterTheme</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menu openen">☰</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="overons.html">Over Ons</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="contact.html" class="btn-nav">Offerte aanvragen</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <h1>Neem contact op</h1>
+    <p>Laten we jouw perfecte menu samenstellen. Vertel ons over jouw evenement en we nemen zo snel mogelijk contact op.</p>
+  </section>
+
+  <!-- CONTACT MAIN -->
+  <section class="contact-main">
+    <div class="contact-grid">
+
+      <!-- LINKS: contactgegevens + kaart -->
+      <div class="contact-info">
+        <h2>Contactgegevens</h2>
+
+        <div class="contact-item">
+          <div class="icon">📞</div>
+          <div>
+            <h4>Telefoon</h4>
+            <p>+31 6 12 34 56 78</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon">✉️</div>
+          <div>
+            <h4>E-mail</h4>
+            <p>info@catertheme.nl</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon">📍</div>
+          <div>
+            <h4>Locatie</h4>
+            <p>Cateringstraat 12<br />1234 AB Amsterdam</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="icon">🕐</div>
+          <div>
+            <h4>Bereikbaar</h4>
+            <p>Ma–Vr: 09:00 – 17:00<br />Za: 10:00 – 14:00</p>
+          </div>
+        </div>
+
+        <!-- Kaart -->
+        <div class="map-placeholder">
+          <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=600&auto=format&fit=crop" alt="Locatie Amsterdam" />
+        </div>
+      </div>
+
+      <!-- RECHTS: formulier -->
+      <div class="contact-form-section">
+        <h2>Vraag een offerte aan</h2>
+
+        <form id="offerte-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="voornaam">Voornaam *</label>
+              <input type="text" id="voornaam" name="voornaam" placeholder="Jouw voornaam" required />
+            </div>
+            <div class="form-group">
+              <label for="achternaam">Achternaam *</label>
+              <input type="text" id="achternaam" name="achternaam" placeholder="Jouw achternaam" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">E-mailadres *</label>
+              <input type="email" id="email" name="email" placeholder="jouw@email.nl" required />
+            </div>
+            <div class="form-group">
+              <label for="telefoon">Telefoonnummer</label>
+              <input type="tel" id="telefoon" name="telefoon" placeholder="+31 6 00 00 00 00" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="evenement">Soort evenement *</label>
+            <select id="evenement" name="evenement" required>
+              <option value="">Selecteer een type...</option>
+              <option value="bruiloft">Bruiloft</option>
+              <option value="bedrijfsfeest">Bedrijfsfeest</option>
+              <option value="verjaardag">Verjaardag</option>
+              <option value="themacatering">Themacatering</option>
+              <option value="anders">Anders</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="datum">Datum evenement</label>
+              <input type="date" id="datum" name="datum" />
+            </div>
+            <div class="form-group">
+              <label for="personen">Aantal personen</label>
+              <input type="number" id="personen" name="personen" placeholder="bijv. 75" min="1" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="bericht">Vertel over uw wensen *</label>
+            <textarea id="bericht" name="bericht" placeholder="Beschrijf uw evenement, thema, dieetwensen, locatie..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-primary form-submit">Offerte aanvragen →</button>
+        </form>
+
+        <!-- Succes melding -->
+        <div class="form-success" id="form-success">
+          <h3>✅ Bedankt voor uw aanvraag!</h3>
+          <p>We hebben uw offerte-aanvraag ontvangen en nemen binnen 2 werkdagen contact met u op.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container">
+      <h2 class="section-title">Veelgestelde vragen</h2>
+      <p class="section-subtitle">Snel antwoord op de meest gestelde vragen</p>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Hoe ver van tevoren moet ik een offerte aanvragen?
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            We raden aan minimaal 6 tot 8 weken voor uw evenement contact op te nemen. Voor grote evenementen zoals bruiloften is 3 tot 6 maanden van tevoren ideaal.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Kunnen jullie rekening houden met dieetwensen?
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            Ja, absoluut. We houden rekening met vegetarische, veganistische, glutenvrije en andere dieetbehoeften. Geef dit aan bij uw aanvraag.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Werken jullie door heel Nederland?
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            Ja, we verzorgen catering door heel Nederland. Afhankelijk van de locatie kunnen reiskosten in rekening worden gebracht.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            Wat kost themacatering gemiddeld?
+            <span>+</span>
+          </div>
+          <div class="faq-answer">
+            De prijs is afhankelijk van het thema, het aantal personen en de gewenste uitstraling. Vraag een vrijblijvende offerte aan voor een persoonlijk prijsvoorstel.
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-logo">🍽 CaterTheme</div>
+      <ul class="footer-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="overons.html">Over Ons</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="#">Privacy</a></li>
+      </ul>
+      <p class="footer-copy">© 2025 CaterTheme – Leila Hoen Catering. Alle rechten voorbehouden.</p>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>

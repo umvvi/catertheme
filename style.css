@@ -1,0 +1,1090 @@
+/* =============================================
+   CaterTheme – Leila Hoen Catering
+   style.css – Gedeelde stijlen voor alle pagina's
+   Kleuren uit PvE:
+     Primair:   #D5DFD9 (neutraal groen/grijs)
+     Accent:    #8EE4AF (frisgroen)
+     Tekst:     #000000
+   Fonts: Playfair Display (koppen) + Open Sans (body)
+   ============================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Open+Sans:wght@400;600;700&display=swap');
+
+/* ---- RESET & BASIS ---- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 16px;
+  color: #000000;
+  background-color: #ffffff;
+  line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Playfair Display', serif;
+  line-height: 1.2;
+}
+
+h1 { font-size: 40px; }
+h2 { font-size: 32px; }
+h3 { font-size: 24px; }
+h4 { font-size: 20px; }
+
+p { font-size: 16px; }
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* ---- CONTAINER ---- */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+/* ---- NAVBAR ---- */
+nav {
+  background-color: #D5DFD9;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.nav-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 32px;
+}
+
+.nav-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #000;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.nav-logo img {
+  height: 80px;
+  width: auto;
+  display: block;
+}
+
+.nav-logo span {
+  color: #000;
+  font-size: 18px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  list-style: none;
+}
+
+.nav-links a {
+  font-size: 15px;
+  font-weight: 600;
+  color: #000;
+  transition: color 0.2s;
+  text-shadow: 0 1px 2px rgba(255, 255, 255, 0.5);
+}
+
+.nav-links a:hover {
+  color: #3a7d5a;
+}
+
+.nav-links a.active {
+  border-bottom: 2px solid #8EE4AF;
+  padding-bottom: 2px;
+}
+
+.btn-nav {
+  background-color: #8EE4AF;
+  color: #000;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 10px 22px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s, box-shadow 0.2s;
+  box-shadow: 0 2px 8px rgba(142, 228, 175, 0.3);
+}
+
+.btn-nav:hover {
+  background-color: #6ecf97;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(142, 228, 175, 0.4);
+}
+
+/* Hamburger (mobiel) */
+.hamburger {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+/* ---- BUTTONS ---- */
+.btn-primary {
+  display: inline-block;
+  background-color: #8EE4AF;
+  color: #000;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 14px 28px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s, box-shadow 0.2s;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(142, 228, 175, 0.2);
+}
+
+.btn-primary:hover {
+  background-color: #6ecf97;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(142, 228, 175, 0.35);
+}
+
+.btn-secondary {
+  display: inline-block;
+  background-color: #D5DFD9;
+  color: #000;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 14px 28px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn-secondary:hover {
+  background-color: #bfcfc5;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.btn-dark {
+  display: inline-block;
+  background-color: #000;
+  color: #fff;
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 14px 28px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s, box-shadow 0.2s;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.btn-dark:hover {
+  background-color: #222;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* ---- SECTION TITELS ---- */
+.section-title {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.section-subtitle {
+  text-align: center;
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 48px;
+}
+
+/* ---- CTA BANNER ---- */
+.cta-banner {
+  background-color: #8EE4AF;
+  padding: 60px 32px;
+  text-align: center;
+}
+
+.cta-banner h2 {
+  margin-bottom: 20px;
+}
+
+.cta-banner p {
+  font-size: 17px;
+  margin-bottom: 28px;
+  color: #222;
+}
+
+/* ---- IMAGE PLACEHOLDER ---- */
+.img-placeholder {
+  background-color: #d0d0d0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #888;
+  font-size: 14px;
+  font-style: italic;
+  border-radius: 8px;
+}
+
+/* ---- FOOTER ---- */
+footer {
+  background-color: #D5DFD9;
+  padding: 40px 32px;
+}
+
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.footer-logo {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.footer-links {
+  display: flex;
+  gap: 28px;
+  list-style: none;
+  flex-wrap: wrap;
+}
+
+.footer-links a {
+  font-size: 14px;
+  color: #333;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: #3a7d5a;
+}
+
+.footer-copy {
+  font-size: 12px;
+  color: #666;
+  width: 100%;
+  margin-top: 16px;
+}
+
+/* =============================================
+   RESPONSIVE – MOBIEL
+   ============================================= */
+@media (max-width: 768px) {
+
+  h1 { font-size: 28px; }
+  h2 { font-size: 22px; }
+  h3 { font-size: 18px; }
+
+  .container {
+    padding: 0 16px;
+  }
+
+  /* Navbar mobiel */
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background-color: #D5DFD9;
+    padding: 20px 32px;
+    gap: 16px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+
+  .btn-nav {
+    display: none;
+  }
+
+  /* Grid naar 1 kolom */
+  .grid-2, .grid-3, .grid-4 {
+    grid-template-columns: 1fr !important;
+  }
+
+  .hero-content {
+    flex-direction: column !important;
+  }
+
+  .hero-text {
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+  }
+
+  .footer-links {
+    gap: 16px;
+  }
+}
+
+/* =============================================
+   INDEX.HTML – HOMEPAGE STYLES
+   ============================================= */
+
+/* ---- HERO ---- */
+.hero {
+  background-color: #f0f4f2;
+  padding: 80px 32px;
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 17px;
+  color: #444;
+  margin-bottom: 32px;
+  max-width: 520px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-img {
+  flex: 1;
+  height: 380px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* ---- OVER ONS ---- */
+.over-ons {
+  padding: 80px 32px;
+}
+
+.over-ons-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.over-ons-img {
+  height: 360px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.over-ons-text h2 {
+  margin-bottom: 16px;
+}
+
+.over-ons-text p {
+  color: #444;
+  margin-bottom: 24px;
+}
+
+/* ---- DIENSTEN ---- */
+.diensten {
+  background-color: #f9faf9;
+  padding: 80px 32px;
+}
+
+.dienst-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.dienst-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.dienst-img {
+  height: 180px;
+}
+
+.dienst-info {
+  padding: 16px;
+}
+
+.dienst-info h4 {
+  margin-bottom: 8px;
+}
+
+.dienst-info p {
+  font-size: 13px;
+  color: #666;
+}
+
+/* ---- TESTIMONIALS ---- */
+.testimonials {
+  padding: 80px 32px;
+  background-color: #fff;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.review-card {
+  background: #f4f8f5;
+  border-radius: 12px;
+  padding: 28px 24px;
+  border-left: 4px solid #8EE4AF;
+}
+
+.review-card p {
+  font-style: italic;
+  color: #333;
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+.review-card span {
+  font-weight: 700;
+  font-size: 14px;
+}
+
+/* ---- PORTFOLIO ---- */
+.portfolio {
+  background-color: #f9faf9;
+  padding: 80px 32px;
+}
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.portfolio-item {
+  border-radius: 12px;
+  overflow: hidden;
+  position: relative;
+  cursor: pointer;
+}
+
+.portfolio-item-img {
+  height: 220px;
+  transition: transform 0.3s;
+}
+
+.portfolio-item:hover .portfolio-item-img img {
+  transform: scale(1.05);
+}
+
+.portfolio-label {
+  background: #000;
+  color: #fff;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* =============================================
+   SERVICES.HTML & CONTACT.HTML – PAGE STYLES
+   ============================================= */
+
+/* ---- PAGE HERO ---- */
+.page-hero {
+  background-color: #f0f4f2;
+  padding: 64px 32px;
+  text-align: center;
+}
+
+.page-hero h1 {
+  margin-bottom: 14px;
+}
+
+.page-hero p {
+  font-size: 17px;
+  color: #555;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* ---- KERNWAARDEN ---- */
+.kernwaarden {
+  padding: 80px 32px;
+  background: #fff;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.waarde-card {
+  background: #f4f8f5;
+  border-radius: 12px;
+  padding: 28px 20px;
+  text-align: center;
+  border-top: 4px solid #8EE4AF;
+}
+
+.waarde-card .icon {
+  font-size: 36px;
+  margin-bottom: 14px;
+}
+
+.waarde-card h4 {
+  margin-bottom: 10px;
+}
+
+.waarde-card p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* ---- DIENSTEN DETAIL ---- */
+.diensten-detail {
+  padding: 80px 32px;
+  background-color: #f9faf9;
+}
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.dienst-block {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.07);
+  transition: transform 0.2s;
+}
+
+.dienst-block:hover {
+  transform: translateY(-4px);
+}
+
+.dienst-block-img {
+  height: 220px;
+}
+
+.dienst-block-body {
+  padding: 24px;
+}
+
+.dienst-block-body h3 {
+  margin-bottom: 12px;
+}
+
+.dienst-block-body p {
+  font-size: 15px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* ---- PRIJZEN ---- */
+.prijzen {
+  padding: 80px 32px;
+  background: #fff;
+}
+
+.prijzen-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.prijs-card {
+  border: 2px solid #D5DFD9;
+  border-radius: 16px;
+  padding: 36px 28px;
+  text-align: center;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.prijs-card:hover {
+  border-color: #8EE4AF;
+  box-shadow: 0 4px 20px rgba(142, 228, 175, 0.3);
+}
+
+.prijs-card.featured {
+  border-color: #8EE4AF;
+  background: #f4fdf8;
+}
+
+.prijs-card h3 {
+  margin-bottom: 8px;
+}
+
+.prijs-card .prijs {
+  font-size: 36px;
+  font-weight: 700;
+  font-family: 'Playfair Display', serif;
+  margin: 16px 0 8px;
+}
+
+.prijs-card .prijs-sub {
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 24px;
+}
+
+.prijs-card ul {
+  list-style: none;
+  text-align: left;
+  margin-bottom: 28px;
+}
+
+.prijs-card ul li {
+  font-size: 14px;
+  padding: 6px 0;
+  border-bottom: 1px solid #eee;
+  color: #333;
+}
+
+.prijs-card ul li::before {
+  content: "✓ ";
+  color: #3a7d5a;
+  font-weight: 700;
+}
+
+/* ---- CONTACT STYLES ---- */
+.contact-main {
+  padding: 80px 32px;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 60px;
+  max-width: 1100px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.contact-info h2 {
+  margin-bottom: 24px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.contact-item .icon {
+  font-size: 24px;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.contact-item h4 {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.contact-item p {
+  font-size: 14px;
+  color: #555;
+}
+
+.map-placeholder {
+  height: 240px;
+  border-radius: 12px;
+  margin-top: 32px;
+}
+
+.contact-form-section h2 {
+  margin-bottom: 28px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #222;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1.5px solid #D5DFD9;
+  border-radius: 8px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14px;
+  color: #000;
+  background: #fff;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #8EE4AF;
+  box-shadow: 0 0 0 3px rgba(142, 228, 175, 0.2);
+}
+
+.form-group textarea {
+  height: 140px;
+  resize: vertical;
+}
+
+.form-submit {
+  width: 100%;
+  padding: 16px;
+  font-size: 16px;
+  border-radius: 8px;
+  margin-top: 8px;
+}
+
+.form-success {
+  display: none;
+  background: #f4fdf8;
+  border: 2px solid #8EE4AF;
+  border-radius: 12px;
+  padding: 28px;
+  text-align: center;
+  margin-top: 24px;
+}
+
+.form-success h3 {
+  margin-bottom: 10px;
+}
+
+.form-success p {
+  color: #555;
+}
+
+/* ---- FAQ ---- */
+.faq {
+  padding: 80px 32px;
+  background: #f9faf9;
+}
+
+.faq-list {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.faq-item {
+  border-bottom: 1.5px solid #D5DFD9;
+  padding: 20px 0;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 16px;
+  gap: 16px;
+}
+
+.faq-question span {
+  font-size: 20px;
+  transition: transform 0.2s;
+  flex-shrink: 0;
+}
+
+.faq-answer {
+  display: none;
+  margin-top: 12px;
+  font-size: 14px;
+  color: #555;
+  line-height: 1.7;
+}
+
+.faq-item.open .faq-answer {
+  display: block;
+}
+
+.faq-item.open .faq-question span {
+  transform: rotate(45deg);
+}
+
+/* =============================================
+   RESPONSIVE – ADDITIONAL MOBILE FIXES
+   ============================================= */
+@media (max-width: 768px) {
+
+  .hero-content {
+    flex-direction: column;
+  }
+
+  .hero-text {
+    text-align: center;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .over-ons-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =============================================
+   OVERONS.HTML – ABOUT PAGE STYLES
+   ============================================= */
+
+/* VERHAAL */
+.verhaal {
+  padding: 80px 32px;
+}
+
+.verhaal-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: center;
+}
+
+.verhaal-img {
+  height: 400px;
+  border-radius: 12px;
+}
+
+.verhaal-text h2 {
+  margin-bottom: 20px;
+}
+
+.verhaal-text p {
+  color: #444;
+  margin-bottom: 16px;
+  font-size: 15px;
+}
+
+/* TEAM */
+.team {
+  background-color: #f9faf9;
+  padding: 80px 32px;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.team-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.07);
+  transition: transform 0.2s;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+}
+
+.team-foto {
+  height: 220px;
+}
+
+.team-info {
+  padding: 20px;
+}
+
+.team-info h4 {
+  margin-bottom: 6px;
+}
+
+.team-info p {
+  font-size: 13px;
+  color: #666;
+}
+
+/* WAARDEN */
+.waarden {
+  padding: 80px 32px;
+  background: #fff;
+}
+
+.waarden-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.waarde-item {
+  text-align: center;
+  padding: 32px 20px;
+  border-radius: 12px;
+  background: #f4f8f5;
+  border-top: 4px solid #8EE4AF;
+}
+
+.waarde-item .icon {
+  font-size: 36px;
+  margin-bottom: 14px;
+}
+
+.waarde-item h4 {
+  margin-bottom: 10px;
+}
+
+.waarde-item p {
+  font-size: 13px;
+  color: #555;
+}
+
+/* TIJDLIJN */
+.tijdlijn {
+  padding: 80px 32px;
+  background: #f9faf9;
+}
+
+.tijdlijn-list {
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.tijdlijn-list::before {
+  content: '';
+  position: absolute;
+  left: 24px;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: #8EE4AF;
+}
+
+.tijdlijn-item {
+  display: flex;
+  gap: 28px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.tijdlijn-dot {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: #8EE4AF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 13px;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.tijdlijn-content h4 {
+  margin-bottom: 6px;
+}
+
+.tijdlijn-content p {
+  font-size: 14px;
+  color: #555;
+}
